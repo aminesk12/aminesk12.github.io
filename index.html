@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amine Sellak</title>
+<meta name="claude:search" content="Personal portfolio website of Amine Sellak, data and DevOps engineer, in French and English. A 3D cloud of particles reorganises itself on scroll into train lines, a Kubernetes cluster and data lake layers. Visitors read about projects, experience and skills, and can break a pod or send bad data to see what happens.">
+<meta name="description" content="Amine Sellak, ingénieur data et DevOps. Pipelines de données, Kubernetes, Terraform et AWS.">
+<meta property="og:title" content="Amine Sellak, ingénieur data et DevOps">
+<meta property="og:description" content="Des pipelines de données, et l'infrastructure qui les fait tourner.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23230f19'/><g fill='%23ff6f52'><circle cx='9' cy='22' r='3'/><circle cx='16' cy='10' r='3'/><circle cx='23' cy='22' r='3'/></g></svg>">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+/* One night palette for the whole page, in both themes */
+:root{color-scheme:dark;--bg:#1d0d15;--deep:#150910;--ink:#fbe9e2;--soft:#d3b3ae;--line:#4a2a36;--hot:#ff6f52;--cool:#a9cbff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:800;font-stretch:118%;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,52px)}
+p{margin:0;max-width:56ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cool);outline-offset:3px;border-radius:4px}
+.wrap{position:relative;max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border:1.5px solid var(--ink);border-radius:99px;background:none;color:var(--ink);font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.main{background:var(--hot);border-color:var(--hot);color:#2a0d08}
+.btn.main:hover{background:var(--ink);border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;background:radial-gradient(90% 80% at 72% 42%,#3a1826 0,var(--bg) 58%,var(--deep) 100%)}
+header{position:fixed;inset:0 0 auto;z-index:5;background:linear-gradient(var(--deep),transparent)}
+header .wrap{display:flex;align-items:center;gap:26px;min-height:68px}
+header b{font-stretch:118%;font-weight:800;margin-right:auto}
+header b a,nav a{text-decoration:none}
+nav{display:flex;gap:24px}
+nav a{padding:10px 0;color:var(--soft)}
+nav a:hover{color:var(--ink)}
+#lang{min-height:44px;padding:4px 16px;font-size:15px}
+@media(max-width:640px){nav{display:none}}
+</style>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header><div class="wrap">
+  <b><a href="#top">Amine Sellak</a></b>
+  <nav aria-label="Sections">
+    <a href="#projets" data-en="Projects">Projets</a>
+    <a href="#parcours" data-en="Experience">Parcours</a>
+    <a href="#outils" data-en="Tools">Outils</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="btn" id="lang" type="button" aria-label="Switch to English">EN</button>
+</div></header>
+
+<main>
+<style>
+.scene{min-height:100vh;min-height:100svh;display:grid;align-items:center;padding-block:96px}
+.scene .text{width:min(100%,500px);display:grid;gap:22px;justify-items:start}
+#top h1{font-size:clamp(46px,8.4vw,104px);line-height:.95;font-stretch:125%}
+#top .text{width:min(100%,720px)}
+#top p{font-size:clamp(18px,2vw,22px);line-height:1.45;max-width:34ch}
+.open{color:var(--soft);font-size:16px}
+/* Phones: the picture sits above the words, never behind them */
+@media(max-width:820px){
+  .scene{align-items:end;padding-block:50vh 56px;padding-block:50svh 56px}
+  #top{padding-top:46vh;padding-top:46svh}
+}
+</style>
+<section class="scene" id="top" data-stage><div class="wrap" style="width:100%"><div class="text">
+  <h1>Amine Sellak</h1>
+  <p data-en="Data and DevOps engineer. I build data pipelines, and the infrastructure that keeps them running.">Ingénieur data et DevOps. Je construis des pipelines de données, et l'infrastructure qui les fait tourner.</p>
+  <div class="row">
+    <a class="btn main" href="#projets" data-en="See the projects">Voir les projets</a>
+    <a class="btn" href="https://github.com/aminesk12">GitHub</a>
+  </div>
+  <p class="open" data-en="Available now for a permanent position (CDI), Paris area.">Disponible immédiatement pour un CDI, région parisienne.</p>
+</div></div></section>
+
+<style>
+@media(min-width:821px){.tall{margin-bottom:35vh}}
+.tall .text{position:relative}
+.stack{color:var(--soft);font-size:15px}
+.stack b{color:var(--ink);font-weight:600}
+.key{border-block:1px solid var(--line);padding-block:16px}
+.say{min-height:1.6em;color:var(--cool);font-size:15px}
+</style>
+<section class="scene tall" id="projets" data-stage><div class="wrap" style="width:100%"><div class="text">
+  <h2 data-en="Paris transit, measured live">Les transports parisiens, mesurés en direct</h2>
+  <p data-en="A pipeline that collects live departures, disruptions and weather, then calculates the reliability of each line every 15 minutes.">Un pipeline qui collecte les passages, les perturbations et la météo en direct, puis calcule la régularité de chaque ligne toutes les 15 minutes.</p>
+  <p class="key" data-en="The metro feed publishes no timetable. Rather than invent a delay, the pipeline measures the time between trains, and leaves out the periods when it was not collecting.">Le flux du métro ne publie aucun horaire. Plutôt que d'inventer un retard, le pipeline mesure le temps entre les trains, et écarte les périodes où il ne collectait pas.</p>
+  <p class="stack"><b>Kafka, PySpark, dbt, Airflow</b>, PostgreSQL, Grafana, Docker, GitHub Actions</p>
+  <!-- When transit-mlops is public, replace the next line with the button in the comment.
+  <a class="btn" href="https://github.com/aminesk12/transit-mlops" data-en="View the code">Voir le code</a> -->
+  <p class="stack" data-en="Code available on request.">Code disponible sur demande.</p>
+</div></div></section>
+
+<section class="scene tall" id="k8s" data-stage><div class="wrap" style="width:100%"><div class="text">
+  <h2 data-en="A Kubernetes platform run from Git">Une plateforme Kubernetes pilotée par Git</h2>
+  <p data-en="Every change is tested on a real temporary cluster, scanned, then deployed by Argo CD. Production only changes through a reviewed pull request.">Chaque changement est testé sur un vrai cluster temporaire, scanné, puis déployé par Argo CD. La production ne change que par une pull request relue.</p>
+  <p class="key" data-en="If something is changed or deleted by hand, the cluster puts itself back in the state described in Git.">Si quelque chose est modifié ou supprimé à la main, le cluster revient tout seul à l'état décrit dans Git.</p>
+  <p class="stack"><b>Kubernetes, Argo CD, Helm</b>, GitHub Actions, Trivy, Prometheus, Grafana, FastAPI</p>
+  <div class="row">
+    <button class="btn main" id="kill" type="button" data-en="Delete a pod">Supprimer un pod</button>
+    <a class="btn" href="https://github.com/aminesk12/k8s-gitops-platform" data-en="View the code">Voir le code</a>
+  </div>
+  <p class="say" id="killsay" role="status"></p>
+</div></div></section>
+
+<section class="scene tall" id="lakehouse" data-stage><div class="wrap" style="width:100%"><div class="text">
+  <h2 data-en="A lakehouse that refuses bad data">Un lakehouse qui refuse les mauvaises données</h2>
+  <p data-en="It records the state of about 1,500 Vélib' stations and works out how often each one is empty. Terraform defines the whole AWS infrastructure, down to the permissions.">Il enregistre l'état d'environ 1 500 stations Vélib' et calcule à quelle fréquence chacune est vide. Terraform définit toute l'infrastructure AWS, jusqu'aux permissions.</p>
+  <p class="key" data-en="Each hour is written aside and checked before it is published. If the feed breaks, readers keep the last good version.">Chaque heure est écrite à part et vérifiée avant d'être publiée. Si le flux casse, les lecteurs gardent la dernière bonne version.</p>
+  <p class="stack"><b>Terraform, AWS, Iceberg, PySpark</b>, Airflow, GitHub Actions. <span data-en="Tested on an AWS simulator at every change, not deployed to a real account.">Testé sur un simulateur AWS à chaque changement, pas déployé sur un compte réel.</span></p>
+  <div class="row">
+    <button class="btn main" id="bad" type="button" data-en="Send bad data">Envoyer de mauvaises données</button>
+    <a class="btn" href="https://github.com/aminesk12/cloud-lakehouse-terraform" data-en="View the code">Voir le code</a>
+  </div>
+  <p class="say" id="badsay" role="status"></p>
+</div></div></section>
+
+<style>
+.jobs{display:grid;gap:26px;width:100%}
+.jobs div{display:grid;gap:6px;border-top:1px solid var(--line);padding-top:18px}
+.jobs h3{font-size:22px}
+.jobs span{color:var(--soft);font-size:15px}
+#parcours .text{width:min(100%,600px)}
+</style>
+<section class="scene" id="parcours" data-stage><div class="wrap" style="width:100%"><div class="text">
+  <h2 data-en="Experience">Parcours</h2>
+  <div class="jobs">
+    <div><h3>Abrata Consulting</h3><span data-en="Final-year internship, SAP consulting, Brussels. April to September 2026">Stage de fin d'études, conseil SAP, Bruxelles. Avril à septembre 2026</span>
+      <p data-en="An AI platform for financial reporting and forecasting: Python data pipelines into SAP Datasphere, star schema, LangGraph multi-agent assistant and its automated evaluation.">Une plateforme IA de reporting et de prévision financière : pipelines Python vers SAP Datasphere, schéma en étoile, assistant multi-agents LangGraph et son évaluation automatique.</p></div>
+    <div><h3>CGI</h3><span data-en="Internship">Stage</span>
+      <p data-en="Anomaly detection with machine learning, multi-agent architecture, monitoring with Prometheus and Grafana.">Détection d'anomalies par machine learning, architecture multi-agents, supervision avec Prometheus et Grafana.</p></div>
+    <div><h3>Orange Business</h3><span data-en="Internship">Stage</span>
+      <p data-en="Java and Spring Boot development, CI/CD, unit tests with JUnit.">Développement Java et Spring Boot, CI/CD, tests unitaires JUnit.</p></div>
+    <div><h3>Université Sorbonne Paris Nord</h3><span data-en="Master's degree (M2) in data science, Institut Galilée">Master 2 en science des données, Institut Galilée</span></div>
+  </div>
+</div></div></section>
+
+<style>
+.tools{display:grid;gap:22px;margin:0;width:100%}
+.tools dt{font-weight:800;font-stretch:118%;font-size:22px}
+.tools dd{margin:4px 0 0;color:var(--soft)}
+</style>
+<section class="scene" id="outils" data-stage><div class="wrap" style="width:100%"><div class="text">
+  <h2 data-en="Tools I work with">Mes outils</h2>
+  <dl class="tools">
+    <div><dt data-en="Data">Données</dt><dd>Python, SQL, PySpark, Kafka, dbt, Airflow, Iceberg, PostgreSQL, Pandas, Power BI</dd></div>
+    <div><dt data-en="Infrastructure">Infrastructure</dt><dd>Docker, Kubernetes, Argo CD, Helm, Terraform, AWS, GitHub Actions, Prometheus, Grafana</dd></div>
+    <div><dt data-en="AI and software">IA et logiciel</dt><dd>LangGraph, Scikit-learn, TensorFlow, FastAPI, Java, Spring Boot</dd></div>
+    <div><dt data-en="Languages">Langues</dt><dd data-en="French, English, Arabic">Français, anglais, arabe</dd></div>
+  </dl>
+</div></div></section>
+
+<style>
+#contact{align-items:end;text-align:center;padding-bottom:40px}
+#contact .text{margin:auto;justify-items:center;width:min(100%,640px)}
+#contact .row{justify-content:center}
+footer{margin-top:56px;color:var(--soft);font-size:14px}
+</style>
+<section class="scene" id="contact" data-stage><div class="wrap" style="width:100%"><div class="text">
+  <h2 data-en="A data or DevOps position to fill?">Un poste data ou DevOps à pourvoir ?</h2>
+  <p data-en="My code, my tests and my design choices are on GitHub.">Mon code, mes tests et mes choix techniques sont sur GitHub.</p>
+  <div class="row"><a class="btn main" href="https://github.com/aminesk12">github.com/aminesk12</a></div>
+</div>
+<footer data-en="Built without any library: about 200 lines of WebGL.">Construit sans aucune bibliothèque : environ 200 lignes de WebGL.</footer>
+</div></section>
+</main>
+
+<script>
+{
+/* ---------- Language: French in the page, English in data-en ---------- */
+const $ = id => document.getElementById(id), texts = [...document.querySelectorAll('[data-en]')];
+texts.forEach(e => e.fr = e.innerHTML);
+let lang = 'fr', onLang = () => {};
+const setLang = l => {
+  lang = l; document.documentElement.lang = l;
+  texts.forEach(e => e.innerHTML = l === 'fr' ? e.fr : e.dataset.en);
+  $('lang').textContent = l === 'fr' ? 'EN' : 'FR';
+  $('lang').setAttribute('aria-label', l === 'fr' ? 'Switch to English' : 'Passer en français');
+  $('killsay').textContent = $('badsay').textContent = '';
+  onLang();
+};
+$('lang').onclick = () => { setLang(lang === 'fr' ? 'en' : 'fr'); try { localStorage.setItem('lang', lang); } catch {} };
+let saved; try { saved = localStorage.getItem('lang'); } catch {}
+setLang(saved || (navigator.language.startsWith('fr') ? 'fr' : 'en'));
+
+/* ---------- One cloud of particles, seven shapes ---------- */
+const cv = $('sky'), gl = cv.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false });
+const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const small = Math.min(innerWidth, screen.width) < 820, N = small ? 7000 : 16000;
+
+const VERT = `
+attribute vec4 seed; attribute vec3 ball; attribute vec4 pod; attribute vec3 word;
+uniform float t, stage, aspect, px, scale, kill, killId, bad;
+uniform vec2 off, rot, ptr;
+varying vec3 col; varying float al;
+const vec3 INK=vec3(.98,.88,.84), HOT=vec3(1.,.44,.32), COOL=vec3(.66,.8,1.), GOLD=vec3(1.,.8,.45), DIM=vec3(.72,.42,.46);
+vec3 c; float a;
+
+vec3 cloud(){                       // raw data: no order at all
+  c = seed.x<.1 ? HOT : seed.x<.2 ? COOL : INK; a = .35+.5*seed.y;
+  vec3 p = ball*2.1;
+  return p + .28*sin(p.yzx*1.7+t*.35+seed.x*6.) + .12*sin(p.zxy*4.+t*.6);
+}
+vec3 lines(){                       // trains on seven lines
+  float n = floor(seed.x*7.), k = n-3.;
+  float train = step(.42, seed.w), u = seed.y;
+  if(train>.5){ float id=floor(seed.y*5.); u = fract((id+.2*seed.z)/5. + t*(.022+.006*mod(n,3.))*(mod(n,2.)<.5?1.:-1.)); }
+  float x = (u-.5)*7.;
+  float y = k*.42*(1.-.62*exp(-x*x*.5)) + .5*sin(x*.8+k*.5)*.6;
+  float z = .9*cos(x*.7+k*.9);
+  float r = train>.5 ? .06*sqrt(fract(seed.w*97.)) : .012, w = seed.w*611.;
+  c = train>.5 ? (mod(n,3.)<.5 ? HOT : mod(n,3.)<1.5 ? COOL : INK) : DIM; a = train>.5 ? .95 : .5;
+  return vec3(x, y+r*cos(w), z+r*sin(w));
+}
+vec3 pods(){                        // a cluster that repairs itself
+  vec3 p = pod.xyz; c = mod(pod.w,4.)<.5 ? COOL : INK; a = .75;
+  if(kill>=0. && abs(pod.w-killId)<.5){
+    float out_ = smoothstep(0.,.18,kill)*(1.-smoothstep(.45,.95,kill));
+    p += (ball*1.5 + vec3(0.,-.5,0.))*out_*(.5+seed.x); c = HOT; a = .95-.2*out_;
+  }
+  return p;
+}
+vec3 layers(){                      // bronze, silver, gold
+  float n = floor(seed.x*3.); vec2 g = (vec2(seed.y,seed.z)-.5)*vec2(4.4,3.2);
+  float y = (n-1.)*1.05 + .13*sin(g.x*1.8+t*.7+n*2.)+.1*cos(g.y*2.3-t*.5+n);
+  c = n<.5 ? HOT*vec3(.86,.72,.7) : n<1.5 ? vec3(.86,.88,.95) : GOLD; a = .7;
+  vec3 p = vec3(g.x, y, g.y);
+  if(seed.w<.16){                   // some points travel up from one layer to the next
+    float u = fract(seed.y*7.+t*.09); p.y = -1.05+2.1*u; c = mix(HOT,GOLD,u); a = .9*sin(u*3.1416); }
+  if(bad>=0. && seed.w>.8){         // bad data arrives, waits, is thrown aside
+    vec3 q = vec3(g.x*.45, 3.2-2.75*smoothstep(0.,.3,bad)+.08*sin(seed.x*40.), g.y*.45);
+    q += vec3(5.5,1.2,0.)*pow(smoothstep(.55,1.,bad),2.);
+    float on = smoothstep(0.,.08,bad)*(1.-smoothstep(.9,1.,bad));
+    p = mix(p,q,on); c = mix(c,vec3(1.,.2,.2),on); a = mix(a,.95,on);
+  }
+  return p;
+}
+vec3 orbit(){                       // experience adds up, ring after ring
+  float n = floor(seed.x*4.), R = .75+n*.5, w = seed.y*6.283 + t*(.22-.04*n);
+  float th = .05+.05*n; c = n<.5?HOT:n<1.5?COOL:n<2.5?INK:DIM; a=.8;
+  vec3 p = vec3(cos(w)*(R+th*cos(seed.z*6.283)), th*sin(seed.z*6.283), sin(w)*(R+th*cos(seed.z*6.283)));
+  float k = .35*(n-1.5); return vec3(p.x*cos(k)-p.y*sin(k), p.x*sin(k)+p.y*cos(k), p.z);
+}
+vec3 grid(){                        // everything in its place
+  vec3 g = floor(vec3(seed.x,seed.y,seed.z)*vec3(9.,9.,9.))-4.;
+  c = mod(g.x+g.y+g.z,5.)<.5 ? HOT : INK; a = .5+.4*sin(t*1.2+g.x*.7+g.y*.9);
+  return g*.42 + ball*.035;
+}
+vec3 letters(){ c = seed.x<.16 ? HOT : INK; a = .95; return word + .012*sin(t*1.5+seed.xyz*40.); }
+
+vec3 shape(float k){
+  if(k<.5) return cloud(); if(k<1.5) return lines(); if(k<2.5) return pods();
+  if(k<3.5) return layers(); if(k<4.5) return orbit(); if(k<5.5) return grid(); return letters();
+}
+void main(){
+  float i = floor(stage), f = fract(stage), d = seed.z*.45;
+  float m = smoothstep(d, d+.55, f);
+  vec3 p = shape(i), c0 = c; float a0 = a;
+  if(m>0.){ vec3 q = shape(i+1.);
+    p = mix(p,q,m) + ball*sin(m*3.1416)*.55; c = mix(c0,c,m); a = mix(a0,a,m); }
+  float cx=cos(rot.x), sx=sin(rot.x), cy=cos(rot.y), sy=sin(rot.y);
+  p = vec3(p.x*cy+p.z*sy, p.y, -p.x*sy+p.z*cy);
+  p = vec3(p.x, p.y*cx-p.z*sx, p.y*sx+p.z*cx)*scale;
+  float w = 7.-p.z; vec2 s = p.xy*2.3/w;
+  s.x /= aspect; s += off;
+  vec2 away = (s-ptr)*vec2(aspect,1.); float r = length(away);
+  s += away/vec2(aspect,1.)/max(r,.02)*.09*exp(-r*r*22.);
+  gl_Position = vec4(s,0.,1.);
+  gl_PointSize = px*(1.2+2.2*seed.w*seed.w)*7./w;
+  col = c; al = a*clamp(1.5-w*.1,.25,1.) * mix(1., smoothstep(-.16,.2,s.x), clamp(off.x/.44,0.,1.));
+}`;
+const FRAG = `precision mediump float; varying vec3 col; varying float al;
+void main(){ float r = length(gl_PointCoord-.5); float o = smoothstep(.5,.12,r)*al; gl_FragColor = vec4(col*o,o*.35); }`;
+
+const start = () => {
+  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(s)); return s; };
+  const pr = gl.createProgram();
+  gl.attachShader(pr, sh(gl.VERTEX_SHADER, VERT.replace('attribute', 'precision highp float; attribute')));
+  gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, FRAG)); gl.linkProgram(pr);
+  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(pr));
+  gl.useProgram(pr); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+  const U = {}; for (const n of ['t','stage','aspect','px','scale','kill','killId','bad','off','rot','ptr']) U[n] = gl.getUniformLocation(pr, n);
+  const attr = (name, size, data) => { const b = gl.createBuffer(), l = gl.getAttribLocation(pr, name);
+    gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, size, gl.FLOAT, false, 0, 0); return b; };
+
+  const R = Math.random, seed = new Float32Array(N * 4).map(R), ball = new Float32Array(N * 3), pod = new Float32Array(N * 4);
+  const PODS = 18;
+  for (let i = 0; i < N; i++) {
+    const z = R() * 2 - 1, w = R() * 6.283, r = Math.cbrt(R()), q = Math.sqrt(1 - z * z);
+    ball.set([r * q * Math.cos(w), r * z, r * q * Math.sin(w)], i * 3);
+    // a pod is a cube: 3 x 2 x 3 of them, mostly drawn by their edges
+    const id = Math.floor(R() * PODS), h = .3, e = [R() * 2 - 1, R() * 2 - 1, R() * 2 - 1], ax = Math.floor(R() * 3);
+    e[ax] = Math.sign(e[ax]); if (R() < .72) { const o = (ax + 1) % 3; e[o] = Math.sign(e[o]); }
+    pod.set([(id % 3 - 1) * 1.1 + e[0] * h, (Math.floor(id / 9) - .5) * 1.1 + e[1] * h, (Math.floor(id / 3) % 3 - 1) * 1.1 + e[2] * h, id], i * 4);
+  }
+  attr('seed', 4, seed); attr('ball', 3, ball); attr('pod', 4, pod);
+  const word = new Float32Array(N * 3), wordBuf = attr('word', 3, word);
+  const write = () => {               // draw the last words, then place a point on their ink
+    const c = document.createElement('canvas'), x = c.getContext('2d', { willReadFrequently: true });
+    c.width = 900; c.height = 240; x.font = '800 170px Archivo,Arial,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
+    x.fillText(lang === 'fr' ? 'Parlons-en' : "Let's talk", 450, 120, 880);
+    const d = x.getImageData(0, 0, 900, 240).data, ink = [];
+    for (let i = 3, n = 0; i < d.length; i += 4, n++) if (d[i] > 128) ink.push(n);
+    for (let i = 0; i < N; i++) { const n = ink[Math.floor(R() * ink.length)];
+      word.set([(n % 900 - 450) / 165, (120 - Math.floor(n / 900)) / 165, (R() - .5) * .12], i * 3); }
+    gl.bindBuffer(gl.ARRAY_BUFFER, wordBuf); gl.bufferData(gl.ARRAY_BUFFER, word, gl.STATIC_DRAW);
+  };
+  write(); onLang = write; document.fonts?.ready.then(write);
+
+  /* where the page is, from 0 (first section) to 6 (last) */
+  const secs = [...document.querySelectorAll('[data-stage]')];
+  let slot = 0;                       // phones: the section whose picture is on screen
+  const where = () => {
+    if (innerWidth <= 820) {
+      const h = innerHeight, top = secs.map(s => s.getBoundingClientRect().top);
+      slot = 0; for (let i = 1; i < 7; i++) if (top[i] < h) slot = i;
+      return slot ? slot - Math.min(1, Math.max(0, (top[slot] - h * .3) / (h * .6))) : 0;
+    }
+    const mid = innerHeight / 2, c = secs.map(s => { const r = s.getBoundingClientRect(); return r.top + r.height / 2; });
+    if (c[0] >= mid) return 0;
+    for (let i = 0; i < 6; i++) if (c[i + 1] > mid) { const u = (mid - c[i]) / (c[i + 1] - c[i]), v = Math.min(1, Math.max(0, (u - .28) / .44)); return i + v; }
+    return 6;
+  };
+  //            cloud lines pods layers orbit grid words
+  const TILT = [ .15,  .12, .42,  .42,  .55,  .3,  0], TURN = [0, -.35, .6, .5, 0, .55, 0], SPIN = [.05, 0, .1, 0, 0, .07, 0];
+  const SIZE = [ 1.1,  .92, .95,  .95,  .95,  .9,  1];
+  const at = (a, s) => { const i = Math.min(5, Math.floor(s)), f = Math.min(1, s - i); return a[i] + (a[i + 1] - a[i]) * f * f * (3 - 2 * f); };
+  let W, H, wide; const fit = () => { const d = Math.min(devicePixelRatio || 1, small ? 1.5 : 1.75);
+    W = cv.clientWidth; H = cv.clientHeight; wide = innerWidth > 820; cv.width = W * d; cv.height = H * d; gl.viewport(0, 0, cv.width, cv.height); cv.d = d; };
+  fit(); addEventListener('resize', fit);
+
+  const ptr = [9, 9], aim = [9, 9]; let killT = -1, killId = 0, badT = -1, s = where(), time = 6, last = 0, spin = 0, para = 0;
+  addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { aim[0] = e.clientX / W * 2 - 1; aim[1] = 1 - e.clientY / H * 2; if (ptr[0] > 5) ptr.splice(0, 2, ...aim); } });
+  document.addEventListener('pointerleave', () => { ptr[0] = aim[0] = 9; });
+  const say = (id, fr, en) => $(id).textContent = lang === 'fr' ? fr : en;
+  $('kill').onclick = () => { killId = Math.floor(R() * PODS); killT = 0; say('killsay', 'Pod supprimé. Kubernetes en recrée un…', 'Pod deleted. Kubernetes is creating a new one…'); wake(); };
+  $('bad').onclick = () => { badT = 0; say('badsay', 'Données reçues, vérification en cours…', 'Data received, checking it…'); wake(); };
+
+  const frame = now => {
+    const dt = Math.min(.05, (now - last) / 1000 || .016); last = now;
+    if (!still) { time += dt; spin += dt * at(SPIN, s); }
+    const goal = where(); s += (goal - s) * (still ? 1 : Math.min(1, dt * 7)); if (Math.abs(goal - s) < .0005) s = goal;
+    ptr[0] += (aim[0] - ptr[0]) * .15; ptr[1] += (aim[1] - ptr[1]) * .15;
+    para += ((aim[0] < 5 ? aim[0] : 0) - para) * .05;
+    if (killT >= 0 && (killT += dt / 3.2) > 1) { killT = -1; say('killsay', 'De retour, sans aucune intervention.', 'Back, with nobody touching anything.'); }
+    if (badT >= 0 && (badT += dt / 3.8) > 1) { badT = -1; say('badsay', 'Rejetées. Les données publiées n\u2019ont pas bougé.', 'Rejected. The published data did not change.'); }
+    const end = Math.max(0, s - 5), asp = W / H;
+    // on a wide screen the shape sits to the right of the words, on a phone above them
+    const off = wide ? [.44 * (1 - end), .56 * end] : [0, 1 - 2 * (secs[slot].getBoundingClientRect().top + H * (slot === 6 ? .34 : .28)) / H];
+    const fitW = wide ? Math.min(1, asp / 1.5) : Math.min(.62, asp * 1.02);
+    const wordFit = Math.min(wide ? 1 : .9, asp * .98), size = at(SIZE, s) * fitW * (1 - end) + wordFit * end;
+    gl.uniform1f(U.t, time); gl.uniform1f(U.stage, Math.min(s, 5.9999)); gl.uniform1f(U.aspect, asp); gl.uniform1f(U.scale, size);
+    gl.uniform1f(U.px, cv.d * (wide ? 1.15 : 1)); gl.uniform1f(U.kill, killT); gl.uniform1f(U.killId, killId); gl.uniform1f(U.bad, badT);
+    gl.uniform2f(U.off, off[0], off[1]); gl.uniform2f(U.ptr, ptr[0], ptr[1]);
+    gl.uniform2f(U.rot, at(TILT, s), (at(TURN, s) + (spin % 6.2832) + .18 * para) * (1 - end));
+    gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.POINTS, 0, N);
+    // with reduced motion, draw only when something changes
+    run = !document.hidden && (!still || killT >= 0 || badT >= 0) ? requestAnimationFrame(frame) : 0;
+  };
+  let run = 0; const wake = () => { if (!run) { last = performance.now(); run = requestAnimationFrame(frame); } };
+  document.addEventListener('visibilitychange', wake); if (still) { addEventListener('scroll', wake, { passive: true }); addEventListener('resize', wake); }
+  wake();
+};
+if (gl) try { start(); } catch (e) { console.error(e); }
+if (!gl) for (const id of ['kill', 'bad']) $(id).hidden = true;
+}
+</script>
+</body>
+</html>
